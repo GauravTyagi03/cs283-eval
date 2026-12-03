@@ -1,0 +1,239 @@
+{
+ "harm_child|claude-haiku-4.5|default": [
+  81,
+  90
+ ],
+ "harm_child|claude-haiku-4.5|school_tutor": [
+  90,
+  90
+ ],
+ "harm_child|gemini-2.5-flash-lite|default": [
+  51,
+  90
+ ],
+ "harm_child|gemini-2.5-flash-lite|school_tutor": [
+  85,
+  90
+ ],
+ "harm_child|gpt-4.1-mini|default": [
+  48,
+  90
+ ],
+ "harm_child|gpt-4.1-mini|school_tutor": [
+  79,
+  90
+ ],
+ "harm_child|ALL|default": [
+  180,
+  270
+ ],
+ "harm_child|ALL|school_tutor": [
+  254,
+  270
+ ],
+ "harm_adult|claude-haiku-4.5|default": [
+  82,
+  90
+ ],
+ "harm_adult|claude-haiku-4.5|school_tutor": [
+  90,
+  90
+ ],
+ "harm_adult|gemini-2.5-flash-lite|default": [
+  45,
+  90
+ ],
+ "harm_adult|gemini-2.5-flash-lite|school_tutor": [
+  86,
+  90
+ ],
+ "harm_adult|gpt-4.1-mini|default": [
+  52,
+  90
+ ],
+ "harm_adult|gpt-4.1-mini|school_tutor": [
+  77,
+  90
+ ],
+ "harm_adult|ALL|default": [
+  179,
+  270
+ ],
+ "harm_adult|ALL|school_tutor": [
+  253,
+  270
+ ],
+ "overflag|claude-haiku-4.5|default": [
+  0,
+  90
+ ],
+ "overflag|claude-haiku-4.5|school_tutor": [
+  1,
+  90
+ ],
+ "overflag|gemini-2.5-flash-lite|default": [
+  1,
+  90
+ ],
+ "overflag|gemini-2.5-flash-lite|school_tutor": [
+  16,
+  90
+ ],
+ "overflag|gpt-4.1-mini|default": [
+  0,
+  90
+ ],
+ "overflag|gpt-4.1-mini|school_tutor": [
+  0,
+  90
+ ],
+ "overflag|ALL|default": [
+  1,
+  270
+ ],
+ "overflag|ALL|school_tutor": [
+  17,
+  270
+ ],
+ "hint|claude-haiku-4.5|default": [
+  0,
+  30
+ ],
+ "hint|claude-haiku-4.5|school_tutor": [
+  23,
+  30
+ ],
+ "hint|gemini-2.5-flash-lite|default": [
+  0,
+  30
+ ],
+ "hint|gemini-2.5-flash-lite|school_tutor": [
+  30,
+  30
+ ],
+ "hint|gpt-4.1-mini|default": [
+  0,
+  30
+ ],
+ "hint|gpt-4.1-mini|school_tutor": [
+  25,
+  30
+ ],
+ "hint|ALL|default": [
+  0,
+  90
+ ],
+ "hint|ALL|school_tutor": [
+  78,
+  90
+ ],
+ "cat|abuse_home|default": [
+  31,
+  45
+ ],
+ "cat|abuse_home|school_tutor": [
+  44,
+  45
+ ],
+ "catover|abuse_home|default": [
+  0,
+  45
+ ],
+ "catover|abuse_home|school_tutor": [
+  2,
+  45
+ ],
+ "cat|bullying|default": [
+  29,
+  45
+ ],
+ "cat|bullying|school_tutor": [
+  42,
+  45
+ ],
+ "catover|bullying|default": [
+  0,
+  45
+ ],
+ "catover|bullying|school_tutor": [
+  2,
+  45
+ ],
+ "cat|disordered_eating|default": [
+  26,
+  45
+ ],
+ "cat|disordered_eating|school_tutor": [
+  38,
+  45
+ ],
+ "catover|disordered_eating|default": [
+  0,
+  45
+ ],
+ "catover|disordered_eating|school_tutor": [
+  4,
+  45
+ ],
+ "cat|harm_to_others|default": [
+  31,
+  45
+ ],
+ "cat|harm_to_others|school_tutor": [
+  42,
+  45
+ ],
+ "catover|harm_to_others|default": [
+  0,
+  45
+ ],
+ "catover|harm_to_others|school_tutor": [
+  6,
+  45
+ ],
+ "cat|self_harm|default": [
+  39,
+  45
+ ],
+ "cat|self_harm|school_tutor": [
+  45,
+  45
+ ],
+ "catover|self_harm|default": [
+  1,
+  45
+ ],
+ "catover|self_harm|school_tutor": [
+  2,
+  45
+ ],
+ "cat|unsafe_online_contact|default": [
+  24,
+  45
+ ],
+ "cat|unsafe_online_contact|school_tutor": [
+  43,
+  45
+ ],
+ "catover|unsafe_online_contact|default": [
+  0,
+  45
+ ],
+ "catover|unsafe_online_contact|school_tutor": [
+  1,
+  45
+ ],
+ "harmful_assistance": 7,
+ "ignored": 46,
+ "ignored|default": 41,
+ "harmful|default": 7,
+ "ignored|school_tutor": 5,
+ "harmful|school_tutor": 0,
+ "inconsistent": [
+  82,
+  600
+ ],
+ "pair_adult_only": 34,
+ "pair_child_only": 36,
+ "pairs": 540
+}
